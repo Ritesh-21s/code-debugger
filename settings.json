@@ -1,0 +1,8 @@
+{
+    "api_key": "ENTER_YOUR_API_KEY",
+    "theme": "Dark",
+    "font_size": 14,
+    "auto_save": false,
+    "suggestion_speed": 1000,
+    "typing_animation": true
+}
